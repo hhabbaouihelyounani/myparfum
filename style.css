@@ -1,0 +1,199 @@
+
+.principale{
+    background-color: #b0926a;
+    color: white;
+    text-align: center;
+    height: 50px;
+    padding: 10px;
+}
+nav{
+    display: flex;
+    padding: 8px;
+    margin-bottom:10px ;
+}
+nav img{
+    width: 150px;
+    padding-left: 70px;
+    margin-right: 300px;
+}
+nav a{
+    text-decoration: none;
+    color: rgb(97, 55, 24);
+    padding: 15px;
+    font-size: larger;
+    border-top: black solid 1px;
+    margin: 5px;
+    transition: .2s;
+}
+nav a:hover{
+    background-color: rgb(172, 83, 20);
+    border-radius: 5px;
+    margin: 0;
+    font-size:x-large;
+}
+h1{
+    text-align: center;
+    color:  rgb(174, 5, 5);
+}
+.mdd img{
+    width: 100%;
+    object-fit: cover;
+}
+.content{
+    display: flex; 
+    gap: 20px;
+    justify-content: center;
+}
+.sous-content img{
+    width: 200px;
+    height: 200px; 
+    object-fit: cover;
+}
+.sous-content p{
+    text-align: center;
+    color:  rgb(174, 5, 5);
+    font-weight: bold;
+}
+.sous-content{
+    width: 300px;
+    background-color:white;
+    border: 2px solid rgb(174, 5, 5);
+    border-radius: 20px;
+    box-shadow: 0 4px 7px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s; box-shadow: 0.3s;
+    height: 450px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.sous-content:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(10, 9, 9, 0.2) ;
+    background-color: rgb(172, 83, 20);
+}
+.stars{
+    color: gold;
+}
+.form{
+    border: 1px solid  #b0926a;
+    border-radius: 20px;
+    background-color:  #b0926a;
+    margin-top: 50px;
+    width: 500px;
+    height: 400px;
+    box-shadow: 0 8px 16px rgba(10, 9, 9, 0.2) ;
+}
+label{
+    font-size: 25px;
+    font-weight: bold;
+    padding: 15px;
+}
+input[type]{
+    border-radius: 10px;
+    width: 200px;
+    padding: 5px;
+    margin-top: 30px;
+}
+input[type="submit"]{
+    background-color:  rgb(71, 30, 2);
+    padding: 10px;
+    margin-left: 150px;
+    width: 150px;
+    margin-top: 30px;
+}
+
+.menu ul{
+    list-style: none;
+    background-color: #b0926a;
+    height: 300px;
+    margin-top: 100px;
+    padding: 10px;
+}
+.menu ul li{
+    font-size: 30px;
+    margin-top: 50px;
+    font-weight: bold;
+    text-align: center;
+}
+.menu ul li a{
+    text-decoration: none;
+    color: white;
+}
+.menu ul li a:hover{
+    font-style: italic;
+}
+.ww{
+    display: flex;
+}
+.ww2 p{
+    text-align: center;
+    font-weight: bold;
+    color:  rgb(174, 5, 5);
+    padding: 100px;
+    padding-right: 100px;
+}
+.ww2 .stars{
+    text-align: center;
+    margin-bottom: 400px;
+}
+@media screen and (max-width: 768px) {
+
+  nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav img {
+    margin: 0;
+    padding: 0;
+    width: 120px;
+  }
+
+  nav a {
+    display: block;
+    border: none;
+    font-size: 18px;
+  }
+
+
+  .content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .sous-content {
+    width: 90%;
+    height: auto;
+    padding: 20px;
+  }
+
+ 
+  .form {
+    width: 90%;
+    height: auto;
+  }
+
+  input[type] {
+    width: 90%;
+  }
+
+  input[type="submit"] {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .menu ul {
+    height: auto;
+  }
+
+  .menu ul li {
+    font-size: 20px;
+  }
+
+ 
+  .mdd img {
+    height: auto;
+  }
+}
